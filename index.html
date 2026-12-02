@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أَلْوَانِي الْجَمِيلَةُ - Media Pembelajaran Bahasa Arab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Noto+Naskh+Arabic:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Dekorasi Latar Bernuansa Ceria & Islami -->
+  <div class="bg-shapes" aria-hidden="true">
+    <span class="shape s1">✦</span>
+    <span class="shape s2">☾</span>
+    <span class="shape s3">✿</span>
+    <span class="shape s4">★</span>
+  </div>
+
+  <div class="app-shell">
+    <!-- Top Bar Navigasi (muncul setelah masuk) -->
+    <header id="topNav" class="top-nav hidden">
+      <div class="brand-mini">
+        <span class="arabic-title-sm">أَلْوَانِي الْجَمِيلَةُ</span>
+        <span class="badge-student" id="studentBadge">Siswa: -</span>
+      </div>
+      <nav class="nav-pills" aria-label="Menu Utama">
+        <button class="nav-btn active" data-screen="screen-materi">📚 Materi</button>
+        <button class="nav-btn" data-screen="screen-perbedaan">⚖️ Muzakkar &amp; Muannas</button>
+        <button class="nav-btn" data-screen="screen-game">🎮 Game</button>
+        <button class="nav-btn" data-screen="screen-evaluasi">📝 Evaluasi</button>
+        <button class="nav-btn" data-screen="screen-hasil">🏆 Hasil</button>
+        <button class="nav-btn nav-teacher" data-screen="screen-guru">👩‍🏫 Guru</button>
+      </nav>
+    </header>
+
+    <main id="mainContent">
+      <!-- 1. HALAMAN PEMBUKA -->
+      <section id="screen-home" class="screen active">
+        <div class="hero-card">
+          <div class="islamic-arch" aria-hidden="true">
+            <svg viewBox="0 0 320 90" class="arch-svg">
+              <path d="M10 85 Q160 5 310 85" fill="none" stroke="#16a34a" stroke-width="4" stroke-dasharray="8 6" />
+              <circle cx="65" cy="48" r="8" fill="#ef4444" />
+              <circle cx="115" cy="28" r="8" fill="#3b82f6" />
+              <circle cx="160" cy="20" r="10" fill="#eab308" />
+              <circle cx="205" cy="28" r="8" fill="#22c55e" />
+              <circle cx="255" cy="48" r="8" fill="#8b5cf6" />
+            </svg>
+          </div>
+
+          <p class="bismillah arabic-text">بِسْمِ اللَّهِ الرَّحْمٰنِ الرَّحِيمِ</p>
+          <h1 class="main-arabic-title arabic-text">أَلْوَانِي الْجَمِيلَةُ</h1>
+          <p class="sub-title">Warna-Warniku • Bahasa Arab Kelas 3 SD</p>
+          <p class="topic-pill">الأَلْوَانُ لِلْمُذَكَّرِ وَالْمُؤَنَّثِ (Warna Muzakkar &amp; Muannas)</p>
+
+          <div class="welcome-illustration">
+            <svg viewBox="0 0 240 120" class="palette-svg" role="img" aria-label="Ilustrasi kuas dan palet warna ceria">
+              <ellipse cx="120" cy="72" rx="88" ry="38" fill="#fffbeb" stroke="#f59e0b" stroke-width="3" />
+              <circle cx="72" cy="64" r="11" fill="#ef4444" />
+              <circle cx="102" cy="52" r="11" fill="#3b82f6" />
+              <circle cx="135" cy="52" r="11" fill="#22c55e" />
+              <circle cx="165" cy="64" r="11" fill="#eab308" />
+              <circle cx="90" cy="86" r="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" />
+              <circle cx="148" cy="86" r="10" fill="#1e293b" />
+              <!-- Kuas -->
+              <rect x="165" y="14" width="10" height="42" rx="4" transform="rotate(28 165 14)" fill="#d97706" />
+              <path d="M153 46 L163 52 L147 62 Z" fill="#0ea5e9" />
+            </svg>
+          </div>
+
+          <form id="startForm" class="start-form">
+            <label for="studentNameInput" class="input-label">Siapa namamu, teman hebat?</label>
+            <input
+              type="text"
+              id="studentNameInput"
+              class="name-input"
+              placeholder="Ketik nama lengkapmu di sini..."
+              maxlength="50"
+              required
+            />
+            <button type="submit" class="btn-primary btn-lg">
+              🚀 MULAI BELAJAR
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <!-- 2. MENU MATERI -->
+      <section id="screen-materi" class="screen">
+        <div class="section-header">
+          <h2>📚 Mengenal 6 Warna dalam Bahasa Arab</h2>
+          <p>Tekan tombol 🔊 untuk mendengarkan pelafalan kata dan contoh kalimatnya!</p>
+        </div>
+        <div id="materiGrid" class="materi-grid"></div>
+      </section>
+
+      <!-- 3. MENU PERBEDAAN MUZAKKAR DAN MUANNAS -->
+      <section id="screen-perbedaan" class="screen">
+        <div class="section-header">
+          <h2>⚖️ Perbedaan Warna Muzakkar &amp; Muannas</h2>
+          <p>Bentuk kata warna menyesuaikan jenis kata benda (isim) yang diterangkan.</p>
+        </div>
+
+        <div class="rule-cards">
+          <div class="rule-box muzakkar-box">
+            <h3>👦 Muzakkar (Laki-laki / Benda Muzakkar)</h3>
+            <p>Umumnya tidak diakhiri <strong>تَاءُ الْمَرْبُوطَة (ـة / ة)</strong>, seperti <strong>قَلَمٌ</strong> (pulpen) atau <strong>كِتَابٌ</strong> (buku). Pola warna umumnya berwazan <strong>أَفْعَلُ</strong>.</p>
+            <div class="example-chip arabic-text">قَلَمٌ أَحْمَرُ <span class="indo-sm">(Pulpen merah)</span></div>
+          </div>
+          <div class="rule-box muannas-box">
+            <h3>👧 Muannas (Perempuan / Benda Muannas)</h3>
+            <p>Umumnya diakhiri <strong>تَاءُ الْمَرْبُوطَة (ـة / ة)</strong>, seperti <strong>حَقِيبَةٌ</strong> (tas) atau <strong>سَيَّارَةٌ</strong> (mobil). Pola warna umumnya berwazan <strong>فَعْلَاءُ</strong>.</p>
+            <div class="example-chip arabic-text">حَقِيبَةٌ حَمْرَاءُ <span class="indo-sm">(Tas merah)</span></div>
+          </div>
+        </div>
+
+        <div class="table-card">
+          <h3>Tabel Perbandingan 6 Warna</h3>
+          <div class="table-responsive">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>Arti</th>
+                  <th>Muzakkar</th>
+                  <th>Muannas</th>
+                  <th>Contoh Muzakkar</th>
+                  <th>Contoh Muannas</th>
+                </tr>
+              </thead>
+              <tbody id="comparisonTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. MENU GAME INTERAKTIF -->
+      <section id="screen-game" class="screen">
+        <div class="section-header">
+          <h2>🎮 Permainan Interaktif</h2>
+          <p>Pilih salah satu permainan seru di bawah ini!</p>
+        </div>
+
+        <div class="game-switcher">
+          <button class="game-tab active" data-game="game1">🎨 Game 1: Pilih Warna</button>
+          <button class="game-tab" data-game="game2">🧩 Game 2: Pasangkan Warna</button>
+          <button class="game-tab" data-game="game3">🔍 Game 3: Tebak Benda</button>
+        </div>
+
+        <!-- GAME 1: PILIH WARNA -->
+        <div id="game1" class="game-panel active">
+          <div class="game-topbar">
+            <span>Soal <strong id="g1Index">1</strong> / <strong id="g1Total">6</strong></span>
+            <span>Skor Game 1: <strong id="g1Score">0</strong></span>
+          </div>
+          <div class="game-card">
+            <div id="g1Visual" class="game-visual"></div>
+            <p id="g1Prompt" class="game-prompt">Pilih nama warna bahasa Arab yang sesuai dengan gambar!</p>
+            <div id="g1Options" class="options-grid"></div>
+            <div id="g1Feedback" class="feedback-box hidden"></div>
+            <button id="g1NextBtn" class="btn-secondary hidden">Soal Berikutnya ➡️</button>
+          </div>
+        </div>
+
+        <!-- GAME 2: PASANGKAN WARNA (DRAG & DROP + KLIK ALTERNATIF) -->
+        <div id="game2" class="game-panel">
+          <div class="game-topbar">
+            <span>Seret (atau klik) pasangan Muzakkar &amp; Muannas yang sesuai</span>
+            <span>Skor Game 2: <strong id="g2Score">0</strong> / 60</span>
+          </div>
+          <p class="hint-text">💡 Tips: Di HP/tablet atau laptop, kamu bisa menarik (drag) kartu Muannas ke kotak Muzakkar, atau klik kartu Muannas lalu klik kotak Muzakkar.</p>
+          <div class="match-board">
+            <div class="match-col">
+              <h4>Muzakkar (Target)</h4>
+              <div id="muzakkarTargets" class="target-list"></div>
+            </div>
+            <div class="match-col">
+              <h4>Muannas (Pilihan)</h4>
+              <div id="muannasDraggables" class="draggable-list"></div>
+            </div>
+          </div>
+          <div id="g2Feedback" class="feedback-box hidden"></div>
+          <button id="g2ResetBtn" class="btn-secondary">🔄 Ulangi Pasangkan Warna</button>
+        </div>
+
+        <!-- GAME 3: TEBAK BENDA -->
+        <div id="game3" class="game-panel">
+          <div class="game-topbar">
+            <span>Soal <strong id="g3Index">1</strong> / <strong id="g3Total">6</strong></span>
+            <span>Skor Game 3: <strong id="g3Score">0</strong></span>
+          </div>
+          <div class="game-card">
+            <div id="g3Visual" class="game-visual"></div>
+            <p class="game-prompt">Pilih kalimat bahasa Arab yang tepat untuk benda berwarna ini!</p>
+            <div id="g3Options" class="options-grid-wide"></div>
+            <div id="g3Feedback" class="feedback-box hidden"></div>
+            <button id="g3NextBtn" class="btn-secondary hidden">Soal Berikutnya ➡️</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. MENU EVALUASI -->
+      <section id="screen-evaluasi" class="screen">
+        <div class="section-header">
+          <h2>📝 Evaluasi (10 Soal Pilihan Ganda)</h2>
+          <p>Setiap jawaban benar bernilai <strong>10 poin</strong>. Nilai akan tersimpan otomatis ke Hasil Belajar &amp; Spreadsheet!</p>
+        </div>
+
+        <div id="evalQuizBox" class="eval-card">
+          <div class="eval-meta">
+            <span>Soal <strong id="evalNum">1</strong> dari <strong>10</strong></span>
+            <span>Poin Saat Ini: <strong id="evalPoints">0</strong></span>
+          </div>
+          <div id="evalVisual" class="game-visual"></div>
+          <h3 id="evalQuestion" class="eval-question"></h3>
+          <div id="evalOptions" class="options-grid-wide"></div>
+          <div id="evalExplanation" class="explanation-box hidden"></div>
+          <button id="evalNextBtn" class="btn-primary hidden">Lanjut ➡️</button>
+        </div>
+
+        <div id="evalDoneBox" class="eval-card hidden">
+          <h3>🎉 Evaluasi Selesai!</h3>
+          <p id="evalSyncStatus" class="sync-status">Menyimpan hasil ke Google Spreadsheet...</p>
+          <p>Nilai akhirmu: <strong id="evalFinalScore">0</strong> / 100</p>
+          <button id="goToResultBtn" class="btn-primary">Lihat Rapor &amp; Hasil Belajar 🏆</button>
+        </div>
+      </section>
+
+      <!-- 6. MENU HASIL BELAJAR -->
+      <section id="screen-hasil" class="screen">
+        <div class="section-header">
+          <h2>🏆 Hasil Belajar Siswa</h2>
+          <p>Rekap capaian latihan evaluasi kamu.</p>
+        </div>
+
+        <div class="result-card" id="resultCard">
+          <div class="result-header">
+            <div>
+              <span class="label-muted">Nama Siswa</span>
+              <h3 id="resName">-</h3>
+            </div>
+            <div class="score-bubble">
+              <span id="resScore">0</span>
+              <small>Nilai</small>
+            </div>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-item">
+              <span>Jumlah Soal</span>
+              <strong id="resTotal">10</strong>
+            </div>
+            <div class="stat-item correct-stat">
+              <span>Jawaban Benar</span>
+              <strong id="resCorrect">0</strong>
+            </div>
+            <div class="stat-item wrong-stat">
+              <span>Jawaban Salah</span>
+              <strong id="resWrong">0</strong>
+            </div>
+            <div class="stat-item predicate-stat">
+              <span>Predikat</span>
+              <strong id="resPredicate">-</strong>
+            </div>
+          </div>
+
+          <div class="motivation-box">
+            <strong>💬 Pesan Motivasi:</strong>
+            <p id="resMotivation">Kerjakan menu Evaluasi terlebih dahulu untuk melihat hasil belajarmu!</p>
+          </div>
+
+          <div class="result-actions">
+            <button id="retryEvalBtn" class="btn-secondary">🔁 Ulangi Latihan</button>
+            <button id="downloadReportBtn" class="btn-primary">📥 Unduh Hasil Belajar (.txt/.html)</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. MENU REKAP LAPORAN GURU -->
+      <section id="screen-guru" class="screen">
+        <div class="section-header">
+          <h2>👩‍🏫 Rekap Laporan Nilai Guru</h2>
+          <p>Menampilkan rekap nilai seluruh siswa dari Google Spreadsheet (serta riwayat lokal di perangkat ini).</p>
+        </div>
+
+        <div class="teacher-toolbar">
+          <button id="refreshTeacherBtn" class="btn-primary">🔄 Muat Ulang Rekap dari Spreadsheet</button>
+          <span id="teacherSyncMsg" class="sync-status">Status: Siap</span>
+        </div>
+
+        <div class="table-card">
+          <div class="table-responsive">
+            <table class="comparison-table teacher-table">
+              <thead>
+                <tr>
+                  <th>Tanggal</th>
+                  <th>Nama Siswa</th>
+                  <th>Nilai</th>
+                  <th>Benar</th>
+                  <th>Salah</th>
+                  <th>Predikat</th>
+                </tr>
+              </thead>
+              <tbody id="teacherTableBody">
+                <tr>
+                  <td colspan="6" class="empty-row">Belum ada data rekap. Klik "Muat Ulang Rekap dari Spreadsheet" atau selesaikan Evaluasi.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
